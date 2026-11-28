@@ -3,7 +3,7 @@
   <header>
     <h1>AvEeNaSh Online Services & POS</h1>
     <p>Empowering Your Connectivity & Transactions</p>
-    <a href="https://wa.me/2349075057520" class="cta-button">Chat on WhatsApp</a>
+    <a href="https://wa.me/2349020263686" class="cta-button">Chat on WhatsApp</a>
   </header>  <section>
     <h2>About Us</h2>
     <p>At AvEeNaSh, we provide fast, secure and reliable digital services including POS operations, data bundles, airtime, bills payment and more—all at your convenience.</p>
