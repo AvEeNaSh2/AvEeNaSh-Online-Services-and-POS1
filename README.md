@@ -3,7 +3,7 @@
   <header>
     <h1>AvEeNaSh Online Services & POS</h1>
     <p>Empowering Your Connectivity & Transactions</p>
-    <a href="https://wa.me/2349075057520" class="cta-button">Chat on WhatsApp</a>
+    <a href="https://wa.me/2349020263686" class="cta-button">Chat on WhatsApp</a>
   </header>  <section>
     <h2>About Us</h2>
     <p>At AvEeNaSh, we provide fast, secure and reliable digital services including POS operations, data bundles, airtime, bills payment and more—all at your convenience.</p>
@@ -45,9 +45,9 @@
     <a href="[https://paystack.com/pay/aveenashservices](https://paystack.shop/pay/dkx55efh5q)" target="_blank" class="cta-button">Pay Now</a>
   </section>  <section>
     <h2>Contact Us</h2>
-    <p>📞 Phone: 08162737159 | 09021564696 | 09020263686</p>
-    <p>📱 WhatsApp: 09075057520</p>
-    <p>📧 Email: aidrisaliyu0@gmail.com</p>
+    <p>📞 Phone: 08162737159 | 09075057520 | 09020263686</p>
+    <p>📱 WhatsApp: 09020263686</p>
+    <p>📧 Email: aveenash000@gmail.com</p>
   </section>  <footer>
     <p>&copy; 2025 AvEeNaSh Online Services & POS. All rights reserved.</p>
   </footer>
